@@ -11,6 +11,7 @@
   "homepage": "https://urdi.ai/",
   "icon": "./.claude-plugin/icon.png",
   "keywords": ["urdi", "workspace", "apps", "tools", "tasks", "skills"],
+  "license": "MIT",
   "privacyPolicyUrl": "https://urdi.ai/privacy/",
   "repository": "https://github.com/urdi-ai/claude-plugin",
   "supportUrl": "https://urdi.ai/support/",
