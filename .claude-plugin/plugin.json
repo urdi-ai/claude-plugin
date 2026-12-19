@@ -1,7 +1,7 @@
 {
   "name": "urdi",
   "displayName": "Urdi",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Find and use the apps, tools, tasks, and skills available to your Urdi account.",
   "author": {
     "name": "Urdi",
@@ -9,7 +9,7 @@
     "url": "https://urdi.ai/"
   },
   "homepage": "https://urdi.ai/",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["urdi", "workspace", "apps", "tools", "tasks", "skills"],
   "license": "MIT",
   "privacyPolicyUrl": "https://urdi.ai/privacy/",
