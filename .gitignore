@@ -11,14 +11,6 @@ Desktop.ini
 *.swo
 *~
 
-# Claude Code local settings
-.claude/settings.local.json
-CLAUDE.local.md
-
-# Environment and secrets
-.env
-.env.*
-
 # Logs and temp files
 *.log
 *.tmp
